@@ -1,0 +1,1 @@
+print("Welcome to Python Programming!\nWe are learning Python.\nPython is easy to understand.")
